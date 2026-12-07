@@ -1,0 +1,57 @@
+[
+  {
+    "id": "TKT-00001",
+    "guildId": "1548664376712626266",
+    "channelId": "1573625698269270037",
+    "userId": "1525040870250778634",
+    "type": "Ban Appeal",
+    "subject": "tset",
+    "details": "g",
+    "infractionId": "fds",
+    "status": "Closed",
+    "claimedBy": "1525040870250778634",
+    "createdAt": "2026-11-21T09:06:43.192Z",
+    "closedAt": "2026-11-21T09:08:09.757Z",
+    "reopenedAt": "2026-11-21T09:07:32.631Z"
+  },
+  {
+    "id": "TKT-00002",
+    "guildId": "1548664376712626266",
+    "channelId": "1573626175354314782",
+    "userId": "1527258063113818185",
+    "type": "Ban Appeal",
+    "subject": "test",
+    "details": "test",
+    "infractionId": "Not provided",
+    "status": "Open",
+    "claimedBy": null,
+    "createdAt": "2026-11-21T09:08:36.190Z"
+  },
+  {
+    "id": "TKT-00003",
+    "guildId": "1548664376712626266",
+    "channelId": "1573626195696816220",
+    "userId": "1525040870250778634",
+    "type": "HR Inquiry",
+    "subject": "t",
+    "details": "t",
+    "infractionId": "t",
+    "status": "Open",
+    "claimedBy": null,
+    "createdAt": "2026-11-21T09:08:41.021Z"
+  },
+  {
+    "id": "TKT-00004",
+    "guildId": "1548664376712626266",
+    "channelId": "1573626411300687876",
+    "userId": "1525040870250778634",
+    "type": "General Support",
+    "subject": "t",
+    "details": "t",
+    "infractionId": "appliable",
+    "status": "Closed",
+    "claimedBy": "1525040870250778634",
+    "createdAt": "2026-11-21T09:09:32.573Z",
+    "closedAt": "2026-11-21T09:09:53.435Z"
+  }
+]
